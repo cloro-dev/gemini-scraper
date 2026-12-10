@@ -1,14 +1,14 @@
 # Gemini Scraper
 
-[![Gemini Scraper by cloro](https://github.com/cloro-dev/gemini-scraper/blob/main/gemini-scraper-hero-image.png)](https://cloro.dev/gemini/?utm_source=github)
+[![Gemini Scraper by cloro](https://github.com/cloro-dev/gemini-scraper/blob/main/gemini-scraper-hero-image.png)](https://cloro.com/gemini/?utm_source=github)
 
-[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.dev/)
+[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.com/)
 
-The [Gemini scraper](https://cloro.dev/gemini/?utm_source=github) by cloro is an API that returns Google Gemini's answers and the sources behind them as structured JSON: the answer text and markdown, and every grounded source with position, label and description. You run no browser and no proxies.
+The [Gemini scraper](https://cloro.com/gemini/?utm_source=github) by cloro is an API that returns Google Gemini's answers and the sources behind them as structured JSON: the answer text and markdown, and every grounded source with position, label and description. You run no browser and no proxies.
 
 ## How do you scrape Gemini answers and their sources?
 
-1. Get an API key at [cloro.dev](https://cloro.dev/?utm_source=github&utm_medium=readme).
+1. Get an API key at [cloro.com](https://cloro.com/?utm_source=github&utm_medium=readme).
 2. POST a prompt to `https://api.cloro.dev/v1/monitor/gemini`.
 3. Read the parsed fields from the JSON response.
 
@@ -43,7 +43,7 @@ curl -X POST https://api.cloro.dev/v1/monitor/gemini \
   -d '{"prompt": "how do AI visibility tracking tools work", "country": "US"}'
 ```
 
-Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.dev/docs/api-reference/endpoint/monitor-gemini).
+Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.com/docs/api-reference/endpoint/monitor-gemini).
 
 ### Request parameters
 
@@ -83,7 +83,7 @@ Alongside `text` and `markdown`:
 
 Gemini returns a narrower structure than AI Mode or ChatGPT.
 
-Full field-level schemas are in the [endpoint reference](https://cloro.dev/docs/api-reference/endpoint/monitor-gemini).
+Full field-level schemas are in the [endpoint reference](https://cloro.com/docs/api-reference/endpoint/monitor-gemini).
 
 ## Use cases
 
@@ -100,7 +100,7 @@ The model API returns generated text. This returns what the Gemini product shows
 
 ### Which service returns Gemini responses as structured JSON?
 
-cloro's Gemini scraper returns them as JSON from one POST to `https://api.cloro.dev/v1/monitor/gemini`: the answer in `text`, the grounded sources in `sources`, and `citationPills`, `places` and `shoppingCards` when the answer carries them, with `markdown` and `rawResponse` on request. A request costs 4 credits async, plus 2 for a sync request and 2 for a US `state` ([pricing](https://cloro.dev/docs/guides/providers)). The Gemini API's [structured output](https://aistudio.google.com/docs/structured-output) makes the model write its own answer as JSON that follows a schema you give it. That answer comes from your API call, so it does not include what the Gemini app showed: its sources panel, place cards and shopping cards.
+cloro's Gemini scraper returns them as JSON from one POST to `https://api.cloro.dev/v1/monitor/gemini`: the answer in `text`, the grounded sources in `sources`, and `citationPills`, `places` and `shoppingCards` when the answer carries them, with `markdown` and `rawResponse` on request. A request costs 4 credits async, plus 2 for a sync request and 2 for a US `state` ([pricing](https://cloro.com/docs/guides/providers)). The Gemini API's [structured output](https://aistudio.google.com/docs/structured-output) makes the model write its own answer as JSON that follows a schema you give it. That answer comes from your API call, so it does not include what the Gemini app showed: its sources panel, place cards and shopping cards.
 
 ### Is Gemini the same as Google AI Mode?
 
@@ -116,13 +116,13 @@ Yes, via `country` and `state`.
 
 ## Learn more
 
-- **Endpoint reference:** [cloro.dev/docs](https://cloro.dev/docs/api-reference/endpoint/monitor-gemini)
-- **Product page:** [cloro.dev/gemini](https://cloro.dev/gemini/)
+- **Endpoint reference:** [cloro.com/docs](https://cloro.com/docs/api-reference/endpoint/monitor-gemini)
+- **Product page:** [cloro.com/gemini](https://cloro.com/gemini/)
 
 ## Other cloro scrapers
 
-[AI Mode](https://cloro.dev/ai-mode/) · [AI Overview](https://cloro.dev/ai-overview/) · [Bing AI Mode](https://cloro.dev/bing-ai-mode/) · [Bing Search](https://cloro.dev/bing-search-api/) · [ChatGPT](https://cloro.dev/chatgpt/) · [Google Search](https://cloro.dev/google-search/) · [Google News](https://cloro.dev/google-news/) · [Meta AI](https://cloro.dev/meta-ai/)
+[AI Mode](https://cloro.com/ai-mode/) · [AI Overview](https://cloro.com/ai-overview/) · [Bing AI Mode](https://cloro.com/bing-ai-mode/) · [Bing Search](https://cloro.com/bing-search-api/) · [ChatGPT](https://cloro.com/chatgpt/) · [Google Search](https://cloro.com/google-search/) · [Google News](https://cloro.com/google-news/) · [Meta AI](https://cloro.com/meta-ai/)
 
 ## Contact us
 
-Questions or support: [ask the docs AI assistant](https://cloro.dev/docs/?assistant).
+Questions or support: [ask the docs AI assistant](https://cloro.com/docs/?assistant).
